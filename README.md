@@ -26,6 +26,16 @@ It came in pretty clean, no duplicates or missing values, so most of the cleanin
 - **Sales has it worse than every other department.** HR's not far behind. R&D is the most stable.
 - **Entry-level roles bleed the most people** — makes sense given the tenure pattern, people are leaving before they even get promoted once.
 
+## DOES EXPERIENCE MEAN HIGHER PAY?
+
+**I ran a simple regression to see how monthly income changes with total years of work experience (1,470 employees).**
+
+- **Each extra year goes with about $468 more in monthly income**
+- **Experience explains about 60% of the differences in income (R-squared 0.597)**
+- **Pay varies much more among experienced staff, so the line is less reliable there**
+
+**This shows the two move together, not that experience alone causes higher pay. Things like job level probably matter too. The data is IBM's made-up sample dataset, so these aren't real salaries.**
+
 ## RECOMMENDATIONS — So what should the company actually do about it?
 
 - **Look hard at overtime policy.** If 3 out of 4 people are working overtime and it's tied to the biggest attrition spike, that's not a coincidence — it's burnout. Worth checking if workload's actually manageable or if headcount's just too thin.
