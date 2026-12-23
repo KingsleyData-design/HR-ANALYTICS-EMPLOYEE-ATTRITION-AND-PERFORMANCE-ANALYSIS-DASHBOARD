@@ -20,7 +20,7 @@ It came in pretty clean, no duplicates or missing values, so most of the cleanin
 
 ## INSIGHTS — What the data actually says?
 
-- **Overtime is the biggest tell.** People who work overtime leave way more than people who don't. And get this — almost 3 out of 4 employees in this dataset are working overtime. That's not a small group, that's most of the company.
+- **Overtime is the biggest tell.** - People who work overtime leave way more than people who don't. About 30% of them left, compared to about 10% of those without overtime. And it's not a tiny group, more than 1 in 4 employees work overtime.
 - **Year one and two are the danger zone.** New hires leave the most. Once someone's past the two-year mark, they're way more likely to stick around.
 - **Younger employees (18-25) bounce the most.** Attrition just keeps dropping the older the age bracket gets.
 - **Sales has it worse than every other department.** HR's not far behind. R&D is the most stable.
